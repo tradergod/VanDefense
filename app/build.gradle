@@ -1,0 +1,39 @@
+plugins { id 'com.android.application' }
+
+// 출시 서명: 프로젝트 루트의 keystore.properties 가 있을 때만 사용 (저장소에 올리지 말 것)
+def ks = new Properties()
+def ksFile = rootProject.file('keystore.properties')
+if (ksFile.exists()) ksFile.withInputStream { ks.load(it) }
+
+android {
+    namespace 'com.lastcamper.game'
+    compileSdk 36
+    buildToolsVersion '35.0.0'
+    defaultConfig {
+        applicationId 'com.lastcamper.game'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '1.0.0'
+    }
+    // github: 앱 안에서 GitHub 릴리즈로 업데이트 / play: 스토어용(인터넷·설치 권한 없음)
+    flavorDimensions = ['store']
+    productFlavors {
+        github { dimension 'store'; isDefault = true }
+        play { dimension 'store' }
+    }
+    signingConfigs {
+        if (ksFile.exists()) release {
+            storeFile rootProject.file(ks['storeFile']); storePassword ks['storePassword']
+            keyAlias ks['keyAlias']; keyPassword ks['keyPassword']
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (ksFile.exists()) signingConfig signingConfigs.release
+        }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    androidResources { noCompress 'webp', 'woff' }
+}

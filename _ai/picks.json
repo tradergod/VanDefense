@@ -1,0 +1,346 @@
+{
+ "k_van1": {
+  "s": 1,
+  "flip": true,
+  "crop": 0.935,
+  "low": 0.1
+ },
+ "k_van2": {
+  "s": 1,
+  "flip": true,
+  "crop": 0.945,
+  "low": 0.09
+ },
+ "k_van3": {
+  "s": 5,
+  "crop": 0.95,
+  "low": 0.06
+ },
+ "boss_seoul_1": {
+  "id": "fuse_seoul1b",
+  "s": 2
+ },
+ "boss_seoul_2": 3,
+ "boss_seoul_3": 3,
+ "boss_tokyo_1": {
+  "id": "fuse_tokyo1b",
+  "s": 1
+ },
+ "boss_tokyo_2": {
+  "id": "fuse_tokyo2",
+  "s": 2,
+  "rect": [
+   182,
+   70,
+   985
+  ]
+ },
+ "boss_tokyo_3": {
+  "id": "fuse_tokyo3",
+  "s": 2,
+  "rect": [
+   158,
+   60,
+   1026
+  ]
+ },
+ "mounts": {
+  "1": [
+   [
+    0.8,
+    0.14
+   ],
+   [
+    0.57,
+    0.06
+   ],
+   [
+    0.37,
+    0.1
+   ],
+   [
+    0.19,
+    0.15
+   ],
+   [
+    0.05,
+    0.19
+   ],
+   [
+    0.93,
+    0.82
+   ]
+  ],
+  "2": [
+   [
+    0.8,
+    0.14
+   ],
+   [
+    0.56,
+    0.12
+   ],
+   [
+    0.35,
+    0.15
+   ],
+   [
+    0.18,
+    0.18
+   ],
+   [
+    0.05,
+    0.21
+   ],
+   [
+    0.93,
+    0.8
+   ]
+  ],
+  "3": [
+   [
+    0.82,
+    0.14
+   ],
+   [
+    0.67,
+    0.08
+   ],
+   [
+    0.525,
+    0.04
+   ],
+   [
+    0.385,
+    0.05
+   ],
+   [
+    0.25,
+    0.09
+   ],
+   [
+    0.12,
+    0.16
+   ]
+  ]
+ },
+ "bosspos": {
+  "seoul": [
+   666,
+   844,
+   776
+  ],
+  "tokyo": [
+   690,
+   706,
+   838
+  ],
+  "sydney": [
+   840,
+   740,
+   640
+  ],
+  "cairo": [
+   560,
+   680,
+   728
+  ],
+  "paris": [
+   685,
+   924,
+   896
+  ],
+  "london": [
+   620,
+   840,
+   770
+  ],
+  "newyork": [
+   938,
+   630,
+   788
+  ]
+ },
+ "boss_sydney_1": {
+  "id": "fuse_sydney1b",
+  "s": 2
+ },
+ "boss_sydney_2": {
+  "id": "fuse_sydney2",
+  "s": 2
+ },
+ "boss_sydney_3": {
+  "id": "fuse_sydney3",
+  "s": 2
+ },
+ "boss_cairo_1": {
+  "id": "fuse_cairo1",
+  "s": 2
+ },
+ "boss_cairo_2": {
+  "id": "fuse_cairo2",
+  "s": 2
+ },
+ "boss_cairo_3": 1,
+ "boss_paris_1": {
+  "id": "fuse_paris1b",
+  "s": 1
+ },
+ "boss_paris_2": 3,
+ "boss_paris_3": 3,
+ "boss_london_1": {
+  "id": "fuse_london1b",
+  "s": 1
+ },
+ "boss_london_2": 3,
+ "boss_london_3": 3,
+ "boss_newyork_1": 3,
+ "boss_newyork_2": 2,
+ "boss_newyork_3": 1,
+ "pano_seoul": 1,
+ "pano_tokyo": 3,
+ "pano_sydney": 3,
+ "pano_cairo": 3,
+ "pano_paris": 3,
+ "pano_london": 2,
+ "pano_newyork": 2,
+ "z_walker": 3,
+ "z_nurse": 3,
+ "z_runner": {
+  "s": 2,
+  "flip": true
+ },
+ "z_brute": 1,
+ "z_spitter": 3,
+ "z_bloater": 3,
+ "z_screamer": {
+  "s": 1,
+  "flip": true
+ },
+ "z_hound": 3,
+ "z_crow": {
+  "s": 3,
+  "flip": true
+ },
+ "z_seoul": {
+  "s": 2,
+  "flip": true
+ },
+ "z_tokyo": {
+  "s": 3,
+  "flip": true
+ },
+ "z_sydney": 3,
+ "z_cairo": {
+  "s": 1,
+  "flip": true
+ },
+ "z_paris": {
+  "s": 1,
+  "low": 0.155,
+  "dil": 10
+ },
+ "z_london": 3,
+ "z_newyork": {
+  "s": 1,
+  "thr": 34
+ },
+ "w_gun": 3,
+ "w_shot": {
+  "s": 3,
+  "flip": true
+ },
+ "w_flame": {
+  "s": 3,
+  "flip": true
+ },
+ "w_saw": {
+  "s": 1,
+  "flip": true
+ },
+ "story_title": 1,
+ "story_pro1": 2,
+ "story_pro2": 1,
+ "story_pro3": 2,
+ "story_pro4": 1,
+ "w_tesla": 3,
+ "w_mortar": {
+  "s": 3,
+  "flip": true
+ },
+ "w_cryo": {
+  "s": 3,
+  "flip": true
+ },
+ "w_rail": {
+  "s": 3,
+  "flip": true
+ },
+ "x_crate": {
+  "s": 1,
+  "low": 0.4
+ },
+ "x_wreck0": {
+  "s": 3,
+  "crop": 0.78
+ },
+ "x_wreck1": {
+  "s": 1,
+  "low": 0.2,
+  "dil": 30
+ },
+ "x_wreck2": 2,
+ "ground_seoul": 1,
+ "ground_tokyo": 1,
+ "ground_sydney": 1,
+ "ground_cairo": 2,
+ "ground_paris": 2,
+ "ground_london": 1,
+ "ground_newyork": 9,
+ "story_seoul_end": 2,
+ "story_sydney_end": 2,
+ "story_cairo_end": 2,
+ "story_paris_end": 1,
+ "story_end2": 2,
+ "story_end1": {
+  "id": "story_end1b",
+  "s": 1
+ },
+ "story_end3": {
+  "id": "story_end3c",
+  "s": 1
+ },
+ "story_tokyo_end": {
+  "id": "story_tokyo_endc",
+  "s": 1
+ },
+ "story_london_end": {
+  "id": "story_london_endb",
+  "s": 3
+ },
+ "story_camp": 1,
+ "story_garage": 1,
+ "map_seoul": 1,
+ "map_tokyo": 1,
+ "map_sydney": 2,
+ "map_cairo": 1,
+ "map_paris": 1,
+ "map_london": 2,
+ "map_newyork": 2,
+ "i_blueprint": {
+  "s": 1,
+  "raw": 1
+ },
+ "i_core": {
+  "s": 2,
+  "thr": 44
+ },
+ "i_engine": 2,
+ "i_medic": 2,
+ "i_part": 1,
+ "i_plate": 2,
+ "i_radar": 2,
+ "i_ram": 1,
+ "i_scrap": 2,
+ "i_wheel": 2
+}

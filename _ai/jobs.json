@@ -1,0 +1,1264 @@
+[
+{
+"id": "k_van1",
+"p": "one old boxy cream and yellow motorhome RV camper with cab-over bunk, rusty, flat side view, facing right, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 1216,
+"h": 832,
+"seeds": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, driver, front view, weapons, volkswagen, car brand emblem, minibus",
+"raw": 1
+},
+{
+"id": "k_van2",
+"p": "one boxy yellow motorhome RV camper with cab-over bunk, welded steel armor plates, spiked front ram bumper, flat side view, facing right, post apocalyptic war rig, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 1216,
+"h": 832,
+"seeds": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, driver, front view, weapons, volkswagen, car brand emblem, minibus",
+"raw": 1
+},
+{
+"id": "k_van3",
+"p": "one massive armored boxy yellow and black motorhome RV fortress, thick steel plates, spikes, huge ram plow, glowing orange engine, flat side view, facing right, post apocalyptic war rig, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 1216,
+"h": 832,
+"seeds": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, driver, front view, weapons, volkswagen, car brand emblem, minibus",
+"raw": 1
+},
+{
+"id": "boss_seoul_1",
+"p": "(tall slender TV tower with round observation deck:1.3), N Seoul Tower on a hill, infested by a giant parasite, fleshy roots and thousands of rusty padlocks growing like scales on the tower, one glowing red eye on the observation deck, heavy rain at night, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_seoul_2",
+"p": "(colossal monster fused with a tall TV tower with round observation deck and antenna:1.3), N Seoul Tower, huge fanged mouth in the deck, tentacle roots with rusty padlock scales, glowing red eyes, heavy rain at night, lightning, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_seoul_3",
+"p": "gigantic demonic dragon worm coiled around a (tall broken TV tower with antenna:1.3), burning red core in open ribcage, many eyes, padlock scales, city on fire, heavy rain at night, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_tokyo_1",
+"p": "red Tokyo Tower infested by parasite, black webs and flesh cocoons on red steel lattice, typhoon clouds, many small glowing eyes, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_tokyo_2",
+"p": "colossal spider monster made from red steel lattice tower, four steel girder legs walking over the city, glowing yellow eyes, typhoon storm, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_tokyo_3",
+"p": "gigantic demonic red spider queen with oni mask face and steel tower horns, open abdomen with burning core, lightning, typhoon vortex, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_sydney_1",
+"p": "Sydney Opera House infested by parasite, white shells cracking open like giant clams with flesh and teeth inside, blazing sunset, harbor, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_sydney_2",
+"p": "colossal sea monster with white opera house shells as armored back, long siren tentacles, screaming mouths, blazing orange sunset, harbor waves, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_sydney_3",
+"p": "gigantic demonic siren leviathan, crown of white sail shells, glowing violet throat core, tentacles, blood red sunset, giant waves, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_cairo_1",
+"p": "Great Sphinx infested by parasite, cracked stone face with glowing orange eyes, black roots bursting from the stone, pyramids, scorching sun, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_cairo_2",
+"p": "colossal living Sphinx monster standing up, lion body of cracked stone and flesh, roaring skull face, pyramids, sandstorm, scorching sun, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_cairo_3",
+"p": "gigantic demonic jackal headed sphinx king, golden broken armor, burning sun core in chest, wings of sand, pyramids, blazing sky, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_paris_1",
+"p": "Eiffel Tower infested by parasite, veil of web and flesh hanging from the iron lattice like a bridal veil, autumn leaves, overcast sky, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_paris_2",
+"p": "colossal monster bride made from iron Eiffel Tower lattice, pale skull face, long torn veil, iron claws, swirling autumn leaves, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_paris_3",
+"p": "gigantic demonic iron queen with Eiffel Tower crown, open iron ribcage with burning heart core, burning wedding dress, swirling autumn leaves, fire, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_london_1",
+"p": "Big Ben clock tower infested by parasite, clock face turned into a huge eye, black roots and flesh, thick fog, lightning, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_london_2",
+"p": "colossal monster made from Big Ben, clock face as a cyclops eye, stone arms with gears, huge fanged mouth, thick green fog, lightning, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_london_3",
+"p": "gigantic demonic clockwork judge with a broken clock halo, bell in open ribcage glowing green, stone wings, gears, fog, lightning, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_newyork_1",
+"p": "Statue of Liberty infested by parasite, black roots crawling over frozen green copper, glowing eyes, snowstorm, frozen harbor, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_newyork_2",
+"p": "colossal monster Statue of Liberty walking, cracked copper face with fanged mouth, tentacle robe, torch with green fire, snowstorm, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_newyork_3",
+"p": "gigantic demonic mother goddess, spiked crown of bones, six arms, burning core in the chest, robe of roots, ice storm, green aurora, street foreground at the bottom, viewed from the street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car, vehicle, volkswagen"
+},
+{
+"id": "boss_tokyo_2b",
+"p": "(red and white steel lattice Tokyo Tower standing on giant spider legs:1.4), glowing eyes on the tower, red girders, colossal walking tower monster, typhoon storm, ruined tokyo street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car"
+},
+{
+"id": "boss_tokyo_3b",
+"p": "(gigantic demonic spider with a red steel lattice Tokyo Tower growing from its back:1.4), burning core, oni mask face, lightning, typhoon vortex, ruined tokyo street",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "car"
+},
+{
+"id": "pano_seoul",
+"p": "dark romanticism oil painting, visible painterly brushwork, atmospheric perspective, deep depth, wide cinematic view of Seoul at night in heavy monsoon rain, N Seoul Tower on Namsan mountain, ruined korean city, neon reflections on wet street, heavy rain, teal and crimson neon glow, volumetric light, dramatic clouds, dark fantasy concept art, highly detailed, masterpiece",
+"w": 1536,
+"h": 640,
+"seeds": [
+1,
+2,
+3
+],
+"tile": 1,
+"raw": 1,
+"neg": "people, vehicle, naive art, abstract, palette knife, water reflection"
+},
+{
+"id": "pano_tokyo",
+"p": "dark romanticism oil painting, visible painterly brushwork, atmospheric perspective, deep depth, wide cinematic view of Tokyo in a violent typhoon, red Tokyo Tower, ruined japanese city, swirling storm clouds, flying debris, typhoon spiral clouds, deep green and red, volumetric light, dramatic clouds, dark fantasy concept art, highly detailed, masterpiece",
+"w": 1536,
+"h": 640,
+"seeds": [
+1,
+2,
+3
+],
+"tile": 1,
+"raw": 1,
+"neg": "people, vehicle, naive art, abstract, palette knife, water reflection"
+},
+{
+"id": "pano_sydney",
+"p": "dark romanticism oil painting, visible painterly brushwork, atmospheric perspective, deep depth, wide cinematic view of Sydney harbour at blazing sunset, Sydney Opera House white shells, Harbour Bridge, ruined city, burning orange and violet sunset, volumetric light, dramatic clouds, dark fantasy concept art, highly detailed, masterpiece",
+"w": 1536,
+"h": 640,
+"seeds": [
+1,
+2,
+3
+],
+"tile": 1,
+"raw": 1,
+"neg": "people, vehicle, naive art, abstract, palette knife, water reflection"
+},
+{
+"id": "pano_cairo",
+"p": "dark romanticism oil painting, visible painterly brushwork, atmospheric perspective, deep depth, wide cinematic view of Cairo desert at scorching summer noon, Great Sphinx and pyramids of Giza, ruined mudbrick city, sandstorm on horizon, golden sun, heat haze, turquoise sky, volumetric light, dramatic clouds, dark fantasy concept art, highly detailed, masterpiece",
+"w": 1536,
+"h": 640,
+"seeds": [
+1,
+2,
+3
+],
+"tile": 1,
+"raw": 1,
+"neg": "people, vehicle, naive art, abstract, palette knife, water reflection"
+},
+{
+"id": "pano_paris",
+"p": "dark romanticism oil painting, visible painterly brushwork, atmospheric perspective, deep depth, wide cinematic view of Paris in autumn, Eiffel Tower, ruined haussmann buildings, golden falling leaves, overcast sky, amber and rust autumn foliage, volumetric light, dramatic clouds, dark fantasy concept art, highly detailed, masterpiece",
+"w": 1536,
+"h": 640,
+"seeds": [
+1,
+2,
+3
+],
+"tile": 1,
+"raw": 1,
+"neg": "people, vehicle, naive art, abstract, palette knife, water reflection"
+},
+{
+"id": "pano_london",
+"p": "dark romanticism oil painting, visible painterly brushwork, atmospheric perspective, deep depth, wide cinematic view of London in thick fog with lightning, Big Ben clock tower, ruined victorian buildings, gas lamps, green-grey fog, blue lightning, volumetric light, dramatic clouds, dark fantasy concept art, highly detailed, masterpiece",
+"w": 1536,
+"h": 640,
+"seeds": [
+1,
+2,
+3
+],
+"tile": 1,
+"raw": 1,
+"neg": "people, vehicle, naive art, abstract, palette knife, water reflection"
+},
+{
+"id": "pano_newyork",
+"p": "dark romanticism oil painting, visible painterly brushwork, atmospheric perspective, deep depth, wide cinematic view of New York in a snowstorm, frozen harbor, Statue of Liberty, ruined skyscrapers covered in snow and ice, cold blue snow, pale green aurora, volumetric light, dramatic clouds, dark fantasy concept art, highly detailed, masterpiece",
+"w": 1536,
+"h": 640,
+"seeds": [
+1,
+2,
+3
+],
+"tile": 1,
+"raw": 1,
+"neg": "people, vehicle, naive art, abstract, palette knife, water reflection"
+},
+{
+"id": "z_walker",
+"p": "one shambling rotten zombie man in torn suit, walking to the left, side view, arms reaching forward, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_nurse",
+"p": "one shambling rotten zombie woman in torn hospital clothes, walking to the left, side view, arms reaching forward, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_runner",
+"p": "one thin feral zombie sprinting to the left, side view, dynamic running pose, torn hoodie, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_brute",
+"p": "one huge muscular mutant zombie brute with giant fists, walking to the left, side view, hulking, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_spitter",
+"p": "one hunched zombie with swollen glowing green throat, walking to the left, side view, toxic green slime, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_bloater",
+"p": "one very fat bloated zombie with glowing orange pustules on the belly, walking to the left, side view, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_screamer",
+"p": "one tall pale screaming zombie woman with long black hair and wide open mouth, floating, side view facing left, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_hound",
+"p": "one rotten undead zombie dog with exposed ribs, running to the left, side view, red eyes, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_crow",
+"p": "one monstrous undead crow with spread wings flying to the left, side view, red eyes, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_seoul",
+"p": "one zombie in a torn transparent raincoat holding a broken umbrella, walking to the left, side view, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_tokyo",
+"p": "one undead samurai zombie in broken red armor with katana, walking to the left, side view, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_sydney",
+"p": "one drowned zombie covered with coral and barnacles and seaweed, walking to the left, side view, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_cairo",
+"p": "one ancient mummy with golden mask and torn bandages, walking to the left, side view, glowing eyes, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_paris",
+"p": "one zombie ballerina in torn white dress and porcelain mask, side view facing left, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_london",
+"p": "one undead plague doctor with beak mask and black coat holding a lantern, walking to the left, side view, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "z_newyork",
+"p": "one frozen zombie firefighter covered in ice with an axe, walking to the left, side view, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame",
+"raw": 1
+},
+{
+"id": "w_gun",
+"p": "one heavy machine gun turret with ammo belt, post apocalyptic scrap metal weapon on a round base, exact side view, barrel pointing right, no people, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person, hands, soldier",
+"raw": 1
+},
+{
+"id": "w_shot",
+"p": "one wide quadruple barrel shotgun cannon turret, post apocalyptic scrap metal weapon on a round base, exact side view, barrel pointing right, no people, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person, hands, soldier",
+"raw": 1
+},
+{
+"id": "w_flame",
+"p": "one flamethrower turret with red fuel tank, post apocalyptic scrap metal weapon on a round base, exact side view, barrel pointing right, no people, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person, hands, soldier",
+"raw": 1
+},
+{
+"id": "w_saw",
+"p": "one circular saw blade launcher turret, post apocalyptic scrap metal weapon on a round base, exact side view, barrel pointing right, no people, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person, hands, soldier",
+"raw": 1
+},
+{
+"id": "w_tesla",
+"p": "one tesla coil turret with copper rings and blue electricity, post apocalyptic scrap metal weapon on a round base, exact side view, barrel pointing right, no people, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person, hands, soldier",
+"raw": 1
+},
+{
+"id": "w_mortar",
+"p": "one short thick mortar cannon turret aiming up, post apocalyptic scrap metal weapon on a round base, exact side view, barrel pointing right, no people, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person, hands, soldier",
+"raw": 1
+},
+{
+"id": "w_cryo",
+"p": "one frost cannon turret with blue ice crystals and frozen tank, post apocalyptic scrap metal weapon on a round base, exact side view, barrel pointing right, no people, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person, hands, soldier",
+"raw": 1
+},
+{
+"id": "w_rail",
+"p": "one long futuristic railgun turret with glowing violet coils, post apocalyptic scrap metal weapon on a round base, exact side view, barrel pointing right, no people, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person, hands, soldier",
+"raw": 1
+},
+{
+"id": "x_wreck0",
+"p": "one burnt wrecked car, rusty, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "x_wreck1",
+"p": "one pile of concrete rubble with bent steel bars, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "x_wreck2",
+"p": "one broken barricade made of tires and scrap wood and barbed wire, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "x_crate",
+"p": "one old military wooden supply crate with a warm glow inside, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "ground_seoul",
+"p": "top down texture of wet cracked asphalt with puddles, seamless ground surface, even lighting",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2
+],
+"tile": 2,
+"neg": "objects, horizon, perspective, people, buildings"
+},
+{
+"id": "ground_tokyo",
+"p": "top down texture of wet dark asphalt with debris and puddles, seamless ground surface, even lighting",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2
+],
+"tile": 2,
+"neg": "objects, horizon, perspective, people, buildings"
+},
+{
+"id": "ground_sydney",
+"p": "top down texture of cracked sandstone pavement, warm orange light, seamless ground surface, even lighting",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2
+],
+"tile": 2,
+"neg": "objects, horizon, perspective, people, buildings"
+},
+{
+"id": "ground_cairo",
+"p": "top down texture of desert sand with cracked stone slabs, seamless ground surface, even lighting",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2
+],
+"tile": 2,
+"neg": "objects, horizon, perspective, people, buildings"
+},
+{
+"id": "ground_paris",
+"p": "top down texture of old cobblestone covered with fallen autumn leaves, seamless ground surface, even lighting",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2
+],
+"tile": 2,
+"neg": "objects, horizon, perspective, people, buildings"
+},
+{
+"id": "ground_london",
+"p": "top down texture of dark wet victorian cobblestone, seamless ground surface, even lighting",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2
+],
+"tile": 2,
+"neg": "objects, horizon, perspective, people, buildings"
+},
+{
+"id": "ground_newyork",
+"p": "top down texture of snow covered cracked asphalt with ice and tire tracks, seamless ground surface, even lighting",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2
+],
+"tile": 2,
+"neg": "objects, horizon, perspective, people, buildings"
+},
+{
+"id": "story_title",
+"p": "an old boxy cream and yellow motorhome RV camper with headlights driving alone on a ruined highway toward a huge monstrous city, epic red sky, seen from behind",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_pro1",
+"p": "dim car repair garage at night, a man repairing an ambulance, a phone glowing on the workbench, warm lamp, melancholic",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_pro2",
+"p": "city collapsing at night, crowds of zombies in fire and smoke, huge black roots growing over the skyscrapers",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_pro3",
+"p": "airport runway at night in rain, a tired korean father in his forties with short black hair and stubble, brown worn jacket, seen from behind, watching a big transport plane fly away, heartbreaking",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_pro4",
+"p": "a tired korean father in his forties with short black hair and stubble, brown worn jacket, sitting in the driver seat of a camper van, holding a small toy tape recorder, dashboard light, tears",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_seoul_end",
+"p": "close up of rusty love padlocks on a fence in rain, one small yellow padlock glowing warmly, city lights behind",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_tokyo_end",
+"p": "crayon drawing of a yellow snail on a ruined concrete wall inside an abandoned shelter, beam of light, childlike drawing",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_sydney_end",
+"p": "a small korean girl, nine years old, short black bob hair, yellow raincoat, seen from behind, looking at the orange sunset ocean from a ship deck",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_cairo_end",
+"p": "a tired korean father in his forties with short black hair and stubble, brown worn jacket, sitting beside an old boxy cream and yellow motorhome RV camper in the desert at dusk, reading a small birthday card, campfire",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_paris_end",
+"p": "a tired korean father in his forties with short black hair and stubble, brown worn jacket, wrapping a bandage around his infected black veined left arm, autumn leaves, inside a ruined cafe, sorrow",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_london_end",
+"p": "ruined laboratory below a clock tower, a locked steel door, a white lab coat on a chair, old tape recorder, one candle, green fog, sorrow",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_end1",
+"p": "a small korean girl, nine years old, short black bob hair, yellow raincoat, running to hug a tired korean father in his forties with short black hair and stubble, brown worn jacket, inside a frozen golden torch chamber, snow falling, warm light, emotional",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_end2",
+"p": "a small korean girl, nine years old, short black bob hair, yellow raincoat, holding the hand of a tired korean father in his forties with short black hair and stubble, brown worn jacket who kneels, his left arm black with infection, warm glowing light, tears, emotional",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_end3",
+"p": "an old boxy cream and yellow motorhome RV camper parked on a spring beach at golden sunset, campfire, a father and a small girl sitting together, cherry blossom petals, peaceful, hopeful",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_camp",
+"p": "an old boxy cream and yellow motorhome RV camper parked in dark ruined forest at night, small campfire, stars, lonely and warm",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "story_garage",
+"p": "interior of a dark workshop, tools, chains, weapon parts on the walls, warm sparks, empty center",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+]
+},
+{
+"id": "icon",
+"p": "close up of an old boxy yellow motorhome RV camper with glowing headlights and a gun turret on the roof, charging out of flames, zombie hands, red sky, strong composition",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2,
+3,
+4
+]
+},
+{
+"id": "i_ram",
+"p": "one spiked steel battering ram bumper, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "i_plate",
+"p": "one thick riveted steel armor plate, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "i_engine",
+"p": "one powerful V8 engine block with glowing exhaust, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "i_wheel",
+"p": "one huge offroad wheel with chains and spikes, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "i_medic",
+"p": "one old red medical repair kit box with wrench and bandage, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "i_radar",
+"p": "one scrap metal radar dish antenna with green screen, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "i_scrap",
+"p": "pile of rusty scrap metal, gears and bolts, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "i_part",
+"p": "one glowing golden mechanical gear part, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "i_core",
+"p": "one glowing red crystal heart with black roots, magical core, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "i_blueprint",
+"p": "one old rolled parchment blueprint with a wax seal, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "i_tape",
+"p": "one small yellow toy cassette tape recorder, full body, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"neg": "scenery, landscape, ground, multiple views, character sheet, cropped, frame, person",
+"raw": 1
+},
+{
+"id": "map_seoul",
+"p": "high aerial birds eye view of Seoul at night in heavy monsoon rain, N Seoul Tower on Namsan mountain, ruined korean city, neon reflections on wet street, winding road through ruined city districts, heavy rain, teal and crimson neon glow",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+],
+"neg": "people"
+},
+{
+"id": "map_tokyo",
+"p": "high aerial birds eye view of Tokyo in a violent typhoon, red Tokyo Tower, ruined japanese city, swirling storm clouds, flying debris, winding road through ruined city districts, typhoon spiral clouds, deep green and red",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+],
+"neg": "people"
+},
+{
+"id": "map_sydney",
+"p": "high aerial birds eye view of Sydney harbour at blazing sunset, Sydney Opera House white shells, Harbour Bridge, ruined city, winding road through ruined city districts, burning orange and violet sunset",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+],
+"neg": "people"
+},
+{
+"id": "map_cairo",
+"p": "high aerial birds eye view of Cairo desert at scorching summer noon, Great Sphinx and pyramids of Giza, ruined mudbrick city, sandstorm on horizon, winding road through ruined city districts, golden sun, heat haze, turquoise sky",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+],
+"neg": "people"
+},
+{
+"id": "map_paris",
+"p": "high aerial birds eye view of Paris in autumn, Eiffel Tower, ruined haussmann buildings, golden falling leaves, overcast sky, winding road through ruined city districts, amber and rust autumn foliage",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+],
+"neg": "people"
+},
+{
+"id": "map_london",
+"p": "high aerial birds eye view of London in thick fog with lightning, Big Ben clock tower, ruined victorian buildings, gas lamps, winding road through ruined city districts, green-grey fog, blue lightning",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+],
+"neg": "people"
+},
+{
+"id": "map_newyork",
+"p": "high aerial birds eye view of New York in a snowstorm, frozen harbor, Statue of Liberty, ruined skyscrapers covered in snow and ice, winding road through ruined city districts, cold blue snow, pale green aurora",
+"w": 1344,
+"h": 768,
+"seeds": [
+1,
+2
+],
+"neg": "people"
+},
+{
+"id": "feature",
+"p": "an old boxy cream and yellow motorhome RV camper with roof turret driving to the right, fighting a horde of zombies, giant monster tower behind in stormy sky, epic wide composition",
+"w": 1536,
+"h": 768,
+"seeds": [
+1,
+2,
+3
+]
+}
+]
