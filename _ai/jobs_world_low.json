@@ -1,0 +1,67 @@
+[
+{
+"id": "lm_sydney",
+"p": "one sydney opera house building with white sail shaped shell roofs, ruined, black roots and coral growing on it, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+4,
+5
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, moon, sun, circle, halo, fire, glow, sky, clouds, painting backdrop, vignette, backdrop shape",
+"steps": 26
+},
+{
+"id": "lm_paris",
+"p": "one ruined eiffel tower, dark iron lattice, black thick roots wrapped around the legs, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+4,
+5
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, moon, sun, circle, halo, fire, glow, sky, clouds, painting backdrop, vignette, backdrop shape",
+"steps": 26
+},
+{
+"id": "lm_tokyo",
+"p": "one ruined tokyo tower, red and white steel lattice tower, black thick roots wrapped around the legs, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+4,
+5
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, moon, sun, circle, halo, fire, glow, sky, clouds, painting backdrop, vignette, backdrop shape",
+"steps": 26
+},
+{
+"id": "b_paris_2",
+"p": "one ruined gothic stone chapel, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+4,
+5
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, moon, sun, circle, halo, fire, glow, sky, clouds, painting backdrop, vignette, backdrop shape",
+"steps": 24
+},
+{
+"id": "b_london_2",
+"p": "one ruined gothic church with spire, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+4,
+5
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, moon, sun, circle, halo, fire, glow, sky, clouds, painting backdrop, vignette, backdrop shape",
+"steps": 24
+}
+]

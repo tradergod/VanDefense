@@ -6,7 +6,7 @@ const M = G.M = {};
 M.fresh = () => ({
   v:1, scrap:60, part:0, cores:0, city:0, best:0, done:{}, at:{}, w:{ gun:1 }, slots:['gun','gun'], gear:{ plate:1, ram:1, engine:1, wheel:1, medic:1, radar:1 },
   mods:[], eq:{ barrel:null, loader:null, power:null, charm:null }, mid:1, seen:{}, tapes:[], buff:null, endless:0, kills:0, runs:0, hard:0, clears:0, supply:0,
-  set:{ bgm:.7, sfx:.8, vib:1, dmg:1, q:1 },
+  wr:{}, set:{ bgm:.7, sfx:.8, vib:1, dmg:1, q:1, auto:1, calm:0 },
 });
 M.load = () => { try { const j = JSON.parse(localStorage.getItem(KEY)); if (j && j.v === 1) { const f = M.fresh(); return M.s = Object.assign(f, j, { set:Object.assign(f.set, j.set), gear:Object.assign(f.gear, j.gear), eq:Object.assign(f.eq, j.eq) }); } } catch (e) {} return M.s = M.fresh(); };
 M.save = () => { try { localStorage.setItem(KEY, JSON.stringify(M.s)); } catch (e) {} };
@@ -29,7 +29,7 @@ M.rollMod = (s, ci, luck, rnd) => {
 M.modName = m => m.r === 3 ? G.LEGEND[m.t] : G.RAR[m.r].n + ' ' + G.MODT[m.t];
 M.modScore = m => m.a.reduce((q, [k, v]) => q + v / G.AFFIX[k].v * (k === 'scrap' ? .6 : k === 'bolt' ? .6 : 1), 0);
 M.modVal = m => Math.round([8, 20, 55, 150][m.r] * (1 + m.c * .8));
-M.addMod = (s, m) => { s.mods.push(m); if (s.mods.length > 40) { const eq = Object.values(s.eq); const l = s.mods.filter(x => !eq.includes(x.id)).sort((a, b) => M.modScore(a) - M.modScore(b))[0]; if (l) M.scrapMod(s, l.id); } };
+M.addMod = (s, m) => { m.n = 1; s.mods.push(m); if (s.mods.length > 40) { const eq = Object.values(s.eq); const l = s.mods.filter(x => !eq.includes(x.id)).sort((a, b) => M.modScore(a) - M.modScore(b))[0]; if (l) M.scrapMod(s, l.id); } };
 M.scrapMod = (s, id) => { const i = s.mods.findIndex(m => m.id === id); if (i < 0 || Object.values(s.eq).includes(id)) return 0; const v = M.modVal(s.mods[i]); s.mods.splice(i, 1); s.scrap += v; return v; };
 M.eqMods = s => Object.values(s.eq).map(id => s.mods.find(m => m.id === id)).filter(Boolean);
 /* 전투에 넘길 능력치 */
@@ -48,14 +48,11 @@ M.stats = s => {
   return st;
 };
 M.power = s => { const t = M.stats(s); return Math.round((t.weapons.reduce((q, w) => q + 50 * Math.pow(1.14, w.lv - 1), 0) * t.dmg * t.rate * (1 + t.crit * (t.critd - 1)) + t.hp / 5 / (1 - t.arm)) ); };
-/* 도시 지도 : 5개 열 + 보스 */
-M.nodes = ci => {
-  const kinds = [['battle','battle'],['battle','scav'],['elite','battle','camp'],['scav','battle'],['elite','camp']];
-  const p = G.CITIES[ci].mapPath, out = [];
-  kinds.forEach((c, i) => c.forEach((k, j) => { const off = c.length === 1 ? 0 : (j / (c.length - 1) - .5) * (c.length === 3 ? .46 : .34);
-    out.push({ id: i + '-' + j, col: i, k, x: p[i][0] + off * .06, y: Math.min(c.length === 3 ? .6 : .66, Math.max(c.length === 3 ? .47 : .41, p[i][1] - .06)) + off }); }));
-  out.push({ id:'5-0', col:5, k:'boss', x:p[5][0], y:p[5][1] }); return out;
-};
+/* 강화할 수 있는 것이 있나 */
+/* 정비소에 볼 것이 있나 : 새 무기, 더 좋은 모듈, 넉넉히 쌓인 고철 */
+M.better = (s, m) => { if (s.mods.some(x => x.t === m.t && x.id !== m.id && M.modScore(x) > M.modScore(m))) return false; const e = s.mods.find(x => x.id === s.eq[m.t]); return !Object.values(s.eq).includes(m.id) && (!e || M.modScore(m) > M.modScore(e) * 1.02); };
+M.news = s => (s.nw || []).length ? 2 : s.mods.some(m => m.n && M.better(s, m)) || s.slots.slice(0, M.slotMax(s)).some(k => k && s.w[k] < M.cap(s) && s.scrap >= 3 * M.wCost(s.w[k]).scrap && s.part >= (M.wCost(s.w[k]).part || 0)) ? 1 : 0;
+M.canUp = s => Object.keys(s.w).some(k => s.slots.slice(0, M.slotMax(s)).includes(k) && s.w[k] < M.cap(s) && M.can(s, M.wCost(s.w[k]))) || Object.keys(s.gear).some(k => s.gear[k] < M.cap(s) && M.can(s, M.gCost(s.gear[k])));
 M.reward = (s, ci, kind, col, repeat, scrapMul) => {
   const base = 58 * Math.pow(1.78, ci) * (1 + col * .1) * (kind === 'elite' ? 1.7 : kind === 'boss' ? 3.4 : 1) * (repeat ? .5 : 1) * scrapMul;
   const r = { scrap: Math.round(base), part: kind === 'boss' ? 3 + ci : kind === 'elite' ? 2 + (ci >> 1) : 1 + (ci >> 2), mods: [] };

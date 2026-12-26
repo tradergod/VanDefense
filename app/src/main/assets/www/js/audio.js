@@ -22,7 +22,7 @@ const SF = {
   whistle:[.3, () => osc('sine', 1900, 500, .8, .18)], up:[.08, () => [392, 523, 784].forEach((f, i) => osc('triangle', f, f, .3, .22, 0, c.currentTime + i * .06))], loot:[.1, () => { osc('sine', 1046, 1046, .7, .18); osc('sine', 1568, 1568, .9, .14, 0, c.currentTime + .09); noi('highpass', 6000, 4000, .3, .06); }], legend:[.2, () => { osc('sine', 98, 98, 1.6, .5); [523, 784, 1046, 1568].forEach((f, i) => osc('triangle', f, f, 1.4, .15, 0, c.currentTime + i * .09)); }],
 };
 A.sfx = k => { if (!A.on || !SF[k] || c.state !== 'running') return; const t = c.currentTime; if (t - (last[k] || 0) < SF[k][0]) return; last[k] = t; SF[k][1](); };
-/* 하은의 자장가 (자작 선율) : 라단조 오음계 */
+/* 윤이의 자장가 (자작 선율) : 라단조 오음계 */
 const LUL = [[69, 2], [72, 1], [74, 3], [72, 1], [69, 2], [67, 3], [65, 2], [67, 1], [69, 3], [62, 3], [69, 2], [72, 1], [74, 2], [77, 1], [76, 2], [72, 1], [74, 3], [69, 2], [67, 1], [65, 2], [64, 1], [62, 6]];
 const hz = m => 440 * Math.pow(2, (m - 69) / 12);
 const bell = (m, t, p, o) => { osc('sine', hz(m), hz(m), 1.5, p, o, t); osc('sine', hz(m) * 3.01, hz(m) * 3.01, .5, p * .22, o, t); };

@@ -1,0 +1,723 @@
+[
+{
+"id": "b_seoul_0",
+"p": "one ruined korean apartment tower block, broken windows, neon glow, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_seoul_1",
+"p": "one ruined small korean shop building with broken neon signboards and awning, two floors, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_seoul_2",
+"p": "one ruined traditional korean hanok house with curved dark tile roof, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_seoul_3",
+"p": "one ruined concrete office building half collapsed with rebar, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "lm_seoul",
+"p": "one tall white broadcast tower with round observation deck on a rocky hill, wrapped by black roots, red glow, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 26
+},
+{
+"id": "t_seoul",
+"p": "one dead pine tree, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, building",
+"steps": 22
+},
+{
+"id": "b_tokyo_0",
+"p": "one ruined narrow japanese city building with vertical broken signboards, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_tokyo_1",
+"p": "one ruined japanese wooden house with dark tiled roof, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_tokyo_2",
+"p": "one ruined japanese red shrine building with curved roof, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_tokyo_3",
+"p": "one ruined small japanese convenience store building, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "lm_tokyo",
+"p": "one red steel lattice tower, wrapped by black roots, red glow, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 26
+},
+{
+"id": "t_tokyo",
+"p": "one dead bonsai like pine tree with twisted trunk, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, building",
+"steps": 22
+},
+{
+"id": "b_sydney_0",
+"p": "one ruined australian sandstone colonial building, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_sydney_1",
+"p": "one ruined beach house with iron roof and veranda, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_sydney_2",
+"p": "one ruined modern glass office building, broken windows, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_sydney_3",
+"p": "one ruined harbour warehouse with rusty roof, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "lm_sydney",
+"p": "one opera house with white shell shaped roofs, covered by coral and black roots, orange glow, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 26
+},
+{
+"id": "t_sydney",
+"p": "one burnt palm tree, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, building",
+"steps": 22
+},
+{
+"id": "b_cairo_0",
+"p": "one ruined mudbrick arab house with flat roof and wooden balcony, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_cairo_1",
+"p": "one ruined small mosque with dome, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_cairo_2",
+"p": "one ruined sandstone temple gate with columns, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_cairo_3",
+"p": "one ruined market building with torn cloth awnings, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "lm_cairo",
+"p": "one giant sphinx statue, cracked stone, golden light in the cracks, black roots, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 26
+},
+{
+"id": "t_cairo",
+"p": "one dry date palm tree, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, building",
+"steps": 22
+},
+{
+"id": "b_paris_0",
+"p": "one ruined parisian haussmann building with mansard roof and balconies, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_paris_1",
+"p": "one ruined parisian cafe building with torn red awning, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_paris_2",
+"p": "one ruined gothic stone chapel, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_paris_3",
+"p": "one ruined parisian corner building with blue roof, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "lm_paris",
+"p": "one iron lattice eiffel tower, wrapped by black roots and flames, orange glow, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 26
+},
+{
+"id": "t_paris",
+"p": "one autumn tree with orange leaves, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, building",
+"steps": 22
+},
+{
+"id": "b_london_0",
+"p": "one ruined victorian brick townhouse with chimneys, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_london_1",
+"p": "one ruined victorian pub building, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_london_2",
+"p": "one ruined gothic church with spire, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_london_3",
+"p": "one ruined brick factory with tall chimney, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "lm_london",
+"p": "one gothic clock tower with glowing green clock face, wrapped by black roots, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 26
+},
+{
+"id": "t_london",
+"p": "one bare dead oak tree, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, building",
+"steps": 22
+},
+{
+"id": "b_newyork_0",
+"p": "one ruined brownstone apartment building with fire escape, snow on the roof, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_newyork_1",
+"p": "one ruined brick building with water tower on the roof, snow, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_newyork_2",
+"p": "one ruined art deco skyscraper, snow and ice, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "b_newyork_3",
+"p": "one ruined diner restaurant building, snow on the roof, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 24
+},
+{
+"id": "lm_newyork",
+"p": "one statue of liberty on stone pedestal, covered by ice and black roots, green glow, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean",
+"steps": 26
+},
+{
+"id": "t_newyork",
+"p": "one bare tree covered with snow, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, building",
+"steps": 22
+},
+{
+"id": "p_nest",
+"p": "one pulsating organic nest of black twisted roots with glowing red eggs and embers, monster hive, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, building",
+"steps": 24
+},
+{
+"id": "p_camp",
+"p": "one small campfire with sleeping bag, canvas tent and lantern, warm light, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, building",
+"steps": 24
+},
+{
+"id": "p_root",
+"p": "one thick wall of black thorny twisted roots, barrier, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, building",
+"steps": 24
+},
+{
+"id": "p_barricade",
+"p": "one police barricade with barbed wire and sandbags, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, building",
+"steps": 24
+},
+{
+"id": "p_lamp",
+"p": "one broken old street lamp post, lit, warm light, isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed",
+"w": 896,
+"h": 896,
+"seeds": [
+1,
+2,
+3
+],
+"raw": 1,
+"neg": "scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean, building",
+"steps": 24
+},
+{
+"id": "lot_seoul",
+"p": "top down texture of dark wet mud and dead grass with rubble, seamless ground surface, even lighting, low contrast, dark, oil painting",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2
+],
+"tile": 2,
+"raw": 1,
+"neg": "objects, horizon, perspective, people, buildings, lava, cracks",
+"steps": 24
+},
+{
+"id": "lot_tokyo",
+"p": "top down texture of dark moss and wet gravel with broken roof tiles, seamless ground surface, even lighting, low contrast, dark, oil painting",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2
+],
+"tile": 2,
+"raw": 1,
+"neg": "objects, horizon, perspective, people, buildings, lava, cracks",
+"steps": 24
+},
+{
+"id": "lot_sydney",
+"p": "top down texture of dry reddish dirt with dead grass and pebbles, seamless ground surface, even lighting, low contrast, dark, oil painting",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2
+],
+"tile": 2,
+"raw": 1,
+"neg": "objects, horizon, perspective, people, buildings, lava, cracks",
+"steps": 24
+},
+{
+"id": "lot_cairo",
+"p": "top down texture of desert sand with small stones, seamless ground surface, even lighting, low contrast, dark, oil painting",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2
+],
+"tile": 2,
+"raw": 1,
+"neg": "objects, horizon, perspective, people, buildings, lava, cracks",
+"steps": 24
+},
+{
+"id": "lot_paris",
+"p": "top down texture of dark soil with scattered dry brown leaves, seamless ground surface, even lighting, low contrast, dark, oil painting",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2
+],
+"tile": 2,
+"raw": 1,
+"neg": "objects, horizon, perspective, people, buildings, lava, cracks",
+"steps": 24
+},
+{
+"id": "lot_london",
+"p": "top down texture of dark wet grass and mud, seamless ground surface, even lighting, low contrast, dark, oil painting",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2
+],
+"tile": 2,
+"raw": 1,
+"neg": "objects, horizon, perspective, people, buildings, lava, cracks",
+"steps": 24
+},
+{
+"id": "lot_newyork",
+"p": "top down texture of snow covered ground with frozen dirt patches, seamless ground surface, even lighting, low contrast, dark, oil painting",
+"w": 1024,
+"h": 1024,
+"seeds": [
+1,
+2
+],
+"tile": 2,
+"raw": 1,
+"neg": "objects, horizon, perspective, people, buildings, lava, cracks",
+"steps": 24
+}
+]

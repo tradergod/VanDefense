@@ -1,0 +1,22 @@
+"""큰 맵(도시 한 판)에 쓰는 건물, 랜드마크, 나무, 바닥 그림 목록 → jobs_world.json"""
+import json
+ISO=", isometric view from above, whole object visible, isolated on plain flat light grey background, centered, dark fantasy oil painting, thick brush strokes, dramatic light, highly detailed"
+NEG="scenery, landscape, street, sky, multiple views, cropped, frame, person, people, sheet, blueprint, modern clean"
+C={
+ 'seoul':(['one ruined korean apartment tower block, broken windows, neon glow','one ruined small korean shop building with broken neon signboards and awning, two floors','one ruined traditional korean hanok house with curved dark tile roof','one ruined concrete office building half collapsed with rebar'],'one tall white broadcast tower with round observation deck on a rocky hill, wrapped by black roots, red glow','one dead pine tree','dark wet mud and dead grass with rubble'),
+ 'tokyo':(['one ruined narrow japanese city building with vertical broken signboards','one ruined japanese wooden house with dark tiled roof','one ruined japanese red shrine building with curved roof','one ruined small japanese convenience store building'],'one red steel lattice tower, wrapped by black roots, red glow','one dead bonsai like pine tree with twisted trunk','dark moss and wet gravel with broken roof tiles'),
+ 'sydney':(['one ruined australian sandstone colonial building','one ruined beach house with iron roof and veranda','one ruined modern glass office building, broken windows','one ruined harbour warehouse with rusty roof'],'one opera house with white shell shaped roofs, covered by coral and black roots, orange glow','one burnt palm tree','dry reddish dirt with dead grass and pebbles'),
+ 'cairo':(['one ruined mudbrick arab house with flat roof and wooden balcony','one ruined small mosque with dome','one ruined sandstone temple gate with columns','one ruined market building with torn cloth awnings'],'one giant sphinx statue, cracked stone, golden light in the cracks, black roots','one dry date palm tree','desert sand with small stones'),
+ 'paris':(['one ruined parisian haussmann building with mansard roof and balconies','one ruined parisian cafe building with torn red awning','one ruined gothic stone chapel','one ruined parisian corner building with blue roof'],'one iron lattice eiffel tower, wrapped by black roots and flames, orange glow','one autumn tree with orange leaves','dark soil with scattered dry brown leaves'),
+ 'london':(['one ruined victorian brick townhouse with chimneys','one ruined victorian pub building','one ruined gothic church with spire','one ruined brick factory with tall chimney'],'one gothic clock tower with glowing green clock face, wrapped by black roots','one bare dead oak tree','dark wet grass and mud'),
+ 'newyork':(['one ruined brownstone apartment building with fire escape, snow on the roof','one ruined brick building with water tower on the roof, snow','one ruined art deco skyscraper, snow and ice','one ruined diner restaurant building, snow on the roof'],'one statue of liberty on stone pedestal, covered by ice and black roots, green glow','one bare tree covered with snow','snow covered ground with frozen dirt patches'),
+}
+J=[]
+for c,(b,l,t,g) in C.items():
+    for i,p in enumerate(b): J.append(dict(id=f'b_{c}_{i}',p=p+ISO,w=896,h=896,seeds=[1,2],raw=1,neg=NEG,steps=24))
+    J.append(dict(id=f'lm_{c}',p=l+ISO,w=896,h=896,seeds=[1,2,3],raw=1,neg=NEG,steps=26))
+    J.append(dict(id=f't_{c}',p=t+ISO,w=896,h=896,seeds=[1,2],raw=1,neg=NEG+', building',steps=22))
+X={'nest':'one pulsating organic nest of black twisted roots with glowing red eggs and embers, monster hive','camp':'one small campfire with sleeping bag, canvas tent and lantern, warm light','root':'one thick wall of black thorny twisted roots, barrier','barricade':'one police barricade with barbed wire and sandbags','lamp':'one broken old street lamp post, lit, warm light'}
+for k,p in X.items(): J.append(dict(id='p_'+k,p=p+ISO,w=896,h=896,seeds=[1,2,3],raw=1,neg=NEG+', building',steps=24))
+for c,(b,l,t,g) in C.items(): J.append(dict(id='lot_'+c,p=f'top down texture of {g}, seamless ground surface, even lighting, low contrast, dark, oil painting',w=1024,h=1024,seeds=[1,2],tile=2,raw=1,neg='objects, horizon, perspective, people, buildings, lava, cracks',steps=24))
+json.dump(J,open('jobs_world.json','w',encoding='utf8'),indent=0); print(sum(len(j['seeds']) for j in J))
