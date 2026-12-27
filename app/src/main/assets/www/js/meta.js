@@ -1,7 +1,7 @@
 /* 영구 성장, 저장, 전리품 계산 (화면과 무관) */
 (function (G) {
 'use strict';
-const KEY = 'lastcamper.save.v1';
+const KEY = G.SAVE || 'lastcamper.save.v1'; /* 3D 화면은 기록을 따로 쓴다 */
 const M = G.M = {};
 M.fresh = () => ({
   v:1, scrap:60, part:0, cores:0, city:0, best:0, done:{}, at:{}, w:{ gun:1 }, slots:['gun','gun'], gear:{ plate:1, ram:1, engine:1, wheel:1, medic:1, radar:1 },

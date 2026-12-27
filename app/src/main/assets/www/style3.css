@@ -1,0 +1,27 @@
+/* 3D 화면(3d.html)에만 쓰는 것 */
+#ld{position:fixed;left:30%;right:30%;top:50%;height:.4rem;background:#2a1d14;z-index:60;border-radius:1rem;overflow:hidden}
+#ld[hidden]{display:none}
+#ld i{display:block;height:100%;width:0;background:#ff8a2a}
+.p3 h1 em{font-style:normal;color:#ff6a2a}
+#fps{position:fixed;left:max(1.4rem,env(safe-area-inset-left));bottom:.5rem;z-index:6;font-size:1.05rem;color:#cbbd9f;opacity:.75;pointer-events:none;text-shadow:0 0 .4rem #000}
+#fps[hidden]{display:none}
+.p3 .rs{color:var(--fire);margin:0}
+#bm button{font:700 16px "NotoG",sans-serif;color:#eadfc8;background:#4a1711;border:2px solid #b98a45;border-radius:6px;padding:12px 18px;min-height:48px}
+#bm{position:fixed;inset:0;z-index:70;display:grid;place-items:center;overflow:auto;background:#0a0706;padding:16px max(16px,env(safe-area-inset-right)) 16px max(16px,env(safe-area-inset-left));font-size:15px;line-height:1.5}
+#bm[hidden]{display:none}
+#bm>div{width:min(560px,100%)}
+#bm .bb button{flex:1 1 140px}
+#bm h2{font-size:21px;margin:0 0 6px}
+#bm p{margin:0 0 10px}
+#bm pre{font:400 13px/1.55 "NotoG",sans-serif;white-space:pre-wrap;color:#cbbd9f;border-top:1px solid #5b4532;padding-top:8px;margin:0 0 12px;user-select:text;-webkit-user-select:text}
+#bm .bb{display:flex;gap:10px;flex-wrap:wrap}
+#bm .pg{height:6px;background:#2a1d14;margin-top:12px}
+#bm .pg i{display:block;height:100%;width:0;background:#ff8a2a}
+/* 재는 동안에는 게임 화면이 보여야 실제와 같다 */
+@media(orientation:landscape){#bm.run{background:none;place-items:end center}#bm.run>div{background:#0a0706e0;padding:10px 16px}#bm.run h2{font-size:16px;margin:0}#bm.run p{margin:0}#bm.run .pg{margin-top:6px}}
+/* 도시 고르기 */
+.p3 .cs{gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.p3 .cs button{font-family:inherit;text-align:left;min-height:4.6rem;min-width:11rem;padding:.6rem 1.3rem;color:var(--dim);background:#0a0706b8;border:0;border-bottom:.25rem solid #5b4532}
+.p3 .cs button b{display:block;font-size:1.8rem;line-height:1.2}
+.p3 .cs button small{font-size:1.1rem}
+.p3 .cs .on{color:var(--bone);background:#4a1711d9;border-color:var(--fire)}

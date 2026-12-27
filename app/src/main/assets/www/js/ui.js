@@ -28,9 +28,9 @@ const box = (h, cls) => { pop().innerHTML = `<div class="dim"><div class="box pa
 /* ---------- 타이틀 ---------- */
 U.title = () => {
   U.mode = 'title'; hud().hidden = true; U.close(); const s = M.s, st = s.seen.prologue; G.A.music('menu');
-  scr().innerHTML = `<div class="title"><img class="bgimg" src="art/story_title.webp" alt=""><div class="shade"></div><div class="in"><h1>라스트<br>캠퍼</h1><p>아빠가 갈게</p><div class="row"><button class="btn" data-a="go">${st ? '이어 달리기' : '시동 걸기'}</button><button class="btn alt" data-a="set">설정</button>${U.nv ? `<button class="btn alt" data-a="upd">새 버전 ${U.nv.v}</button>` : ''}</div></div></div>`;
+  scr().innerHTML = `<div class="title"><img class="bgimg" src="art/story_title.webp" alt=""><div class="shade"></div><div class="in"><h1>라스트<br>캠퍼</h1><p>아빠가 갈게</p><div class="row"><button class="btn" data-a="go">${st ? '이어 달리기' : '시동 걸기'}</button><button class="btn" data-a="go3">3D로 달리기</button><button class="btn alt" data-a="set">설정</button>${U.nv ? `<button class="btn alt" data-a="upd">새 버전 ${U.nv.v}</button>` : ''}</div></div></div>`;
 };
-act({ go:async () => { if (!M.s.seen.prologue) { await U.story('prologue'); M.s.seen.prologue = 1; M.save(); U.enter(0); } else U.fade(U.world); }, set:() => U.settings(), title:() => U.fade(U.title), close:() => { U.close(); if (G.b && !G.b.over) G.b.pause = false; } });
+act({ go3:() => U.fade(() => { M.save(); location.replace('3d.html'); return wait(1500); }), go:async () => { if (!M.s.seen.prologue) { await U.story('prologue'); M.s.seen.prologue = 1; M.save(); U.enter(0); } else U.fade(U.world); }, set:() => U.settings(), title:() => U.fade(U.title), close:() => { U.close(); if (G.b && !G.b.over) G.b.pause = false; } });
 /* ---------- 이야기 ---------- */
 U.josa = josa; U.ro = ro; U.box = box; U.act = act;
 U.story = key => new Promise(done => {

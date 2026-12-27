@@ -13,15 +13,18 @@
 | 위치 | 내용 |
 |---|---|
 | `app/src/main/assets/www` | 게임 본체 (WebGL2, 외부 라이브러리 없음) |
+| `app/src/main/assets/www/3d.html` | 3D로 달리는 서울, 도쿄, 시드니. 규칙과 화면 단추는 본편과 같은 코드를 쓰고 기록만 따로 저장 |
 | `app/src/main/java` | 게임을 띄우는 안드로이드 껍데기 |
 | `app/src/github` | 앱 내 업데이트 (GitHub 배포판 전용) |
 | `app/src/play` | 스토어용. 인터넷과 설치 권한이 없음 |
+| `tools/3d` | 3D 모형을 깎는 도구(`bake.js`)와 개발용 확인 명령(`dev.js`) |
 | `docs` | 스토리, 기획, 출시 준비 문서, 시안집 |
 | `tools` | 규칙 시험, 밸런스 시험, 개발 서버, 릴리즈 |
 
 ## 개발
 ```sh
-node tools/serve.js      # http://localhost:5177 에서 바로 실행
+node tools/serve.js      # http://localhost:5177 에서 바로 실행. 3D는 /3d.html, 확인 명령은 /3d.html?dev
+node tools/3d/bake.js [이름]  # 3D 모형 다시 만들기
 node tools/test.js       # 게임 규칙 시험
 bash tools/test-update.sh  # 업데이트 내려받기 시험
 ```
