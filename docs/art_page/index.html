@@ -33,7 +33,7 @@ footer{padding:80px 0 60px;color:var(--dim);font-size:16px}
 <header class="hero"><img src="art/story_title.webp" alt="폐허의 도시로 향하는 캠핑카"><div><h1>라스트 캠퍼</h1><p>캠핑 약속을 늘 다음으로 미루던 아빠가, 한 번도 달려 보지 못한 캠핑카를 몰고 좀비가 지배하는 일곱 도시를 건너 막내딸과 아내를 데리러 간다. 도시마다 넓은 지도를 직접 달리며 갈 길을 고른다.</p></div></header>
 <nav id="nav" aria-label="도시"></nav>
 <section class="w" id="prologue"><h2>11분 늦었다</h2><p class="lead">윤이의 아홉 번째 생일, 노팡은 마지막 차 한 대만 고치고 가겠다고 했다. 그날 밤 도시가 무너졌고, 무너지는 학교에서 원이와 준이를 찾아 태웠지만, 대피소에 닿았을 때 리댜와 막내 윤이를 태운 수송기는 이미 떠올라 있었다. 활주로에는 장난감 녹음기 하나가 남아 있었다.</p><div class="g4" id="pro"></div></section>
-<section class="w" id="play"><h2>도시를 직접 달린다</h2><p class="lead">도시 하나가 한 판이다. 넓은 지도에서 갈 길을 스스로 고르고, 둥지 셋을 태우면 랜드마크가 열린다. 아래는 실제 게임 화면이다.</p><div class="g4" id="pl"></div></section>
+<section class="w" id="play"><h2>도시를 가로질러 달린다</h2><p class="lead">도시 하나가 한 판이다. 캠핑카는 정해진 길을 따라 알아서 달리고, 위아래로 끌어 피하며 길을 막은 둥지 넷을 태우면 랜드마크에 닿는다. 아래는 실제 게임 화면이다.</p><div class="g4" id="pl"></div></section>
 <div id="cities"></div>
 <section class="w" id="ending"><h2>이번엔 내가 데리러 왔어</h2><p class="lead">마지막 도시에서 노팡은 딸의 이름마저 잊는다. 윤이는 울지 않고 자장가를 부른다. 이름은 잊었어도 노래는 남아 있었다. 일곱 개의 코어와 엄마의 기록, 윤이의 피 한 방울로 만든 첫 치료제가 아빠의 팔에 들어간다. 다음 목적지는 런던. 얼린 연구실에서 잠든 리댜를 깨우러, 이번엔 다 같이 간다.</p><div class="g4" id="end"></div></section>
 <section class="w"><h2>달팽이호</h2><p class="lead">윤이가 붙인 이름이다. 달팽이는 집을 업고 다니니까 아무도 잃어버리지 않는다. 도시를 정복할수록 모습이 바뀐다.</p><div class="vans" id="vans"></div></section>
@@ -55,7 +55,7 @@ $('nav').innerHTML='<a href="#prologue">프롤로그</a>'+C.map(c=>`<a href="#${
 $('pro').innerHTML=[['pro1','아빠, 언제 와?'],['pro2','뿌리가 도시를 삼키다'],['pro3','떠난 수송기'],['pro4','남겨진 테이프']].map(x=>f('story_'+x[0],x[1])).join('');
 $('end').innerHTML=[['end1','꼬마야, 너는 누구니?'],['end2','첫 번째 치료제'],['end3','윤이랑 캠핑 1회']].map(x=>f('story_'+x[0],x[1])).join('');
 $('cities').innerHTML=C.map(([k,n,w,l,b,p,t,q])=>`<section class="city" id="${k}"><header><img loading="lazy" src="art/pano_${k}.webp" alt="${n} 배경"><div class="w"><h2>${n}</h2><p>${w} · ${l}</p></div></header><div class="w"><div class="g3">${p.map((x,i)=>f(`boss_${k}_${i+1}`,x,`${b} ${i+1}페이즈`)).join('')}</div><div class="tale">${k==='newyork'?`<img loading="lazy" src="art/map_newyork.webp" alt="뉴욕 지도">`:`<img loading="lazy" src="art/story_${k}_end.webp" alt="${n} 이야기 장면">`}<div>${t}<blockquote>"${q}"</blockquote></div></div></div></section>`).join('');
-$('pl').innerHTML=[['play_map','갈 곳을 고르는 지도'],['play_seoul','비 내리는 서울'],['play_london','런던의 둥지'],['play_newyork','눈 덮인 뉴욕']].map(x=>f(x[0],x[1])).join('');
+$('pl').innerHTML=[['play_map','남은 길을 보여 주는 지도'],['play_seoul','비 내리는 서울'],['play_london','런던의 둥지'],['play_newyork','눈 덮인 뉴욕']].map(x=>f(x[0],x[1])).join('');
 $('vans').innerHTML=['낡은 캠핑카','무장한 캠핑카','달리는 요새'].map((x,i)=>f('van'+(i+1),x)).join('');
 $('foes').innerHTML=[['walker','망자'],['nurse','망자'],['runner','질주자'],['hound','사냥개'],['crow','까마귀 떼'],['spitter','토혈귀'],['bloater','부푼 자'],['screamer','절규하는 자'],['brute','거구'],['seoul','우비 망자'],['tokyo','망령 무사'],['sydney','산호 익사자'],['cairo','황금 미라'],['paris','가면 무희'],['london','역병 의사'],['newyork','얼어붙은 소방관']].map(x=>f('z_'+x[0],x[1])).join('');
 $('guns').innerHTML=[['gun','고철 기관총'],['shot','사중 산탄포'],['tesla','테슬라 코일'],['mortar','철거 박격포'],['flame','용접 화염포'],['saw','톱날 사출기'],['cryo','급속 냉각포'],['rail','윤이의 별']].map(x=>f('w_'+x[0],x[1])).join('');

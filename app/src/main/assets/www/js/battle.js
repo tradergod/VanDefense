@@ -137,6 +137,7 @@ class Battle {
     this.emit('skill', { id:s.id }); return true;
   }
   move(dy) { this.van.ty = clamp(this.van.ty + dy, 490, 604); }
+  laneY() { return this.van.ty; }
   lane(y) { this.van.ty = clamp(y, 490, 604); }
   /* 큰 맵에서 키운 상태(run)를 이어받는다. 강화 단계는 무기가 아니라 칸에 붙는다 */
   carry(r) { this.weps.forEach((q, i) => q.tier = (r.tiers || [])[i] || 1); Object.assign(this.mul, r.mul); this.cards = { ...r.cards }; this.bolt = r.bolt; const v = this.van; v.mhp = this.st.hp * (this.mul.hp || 1); v.hp = v.mhp * Math.max(this.boss ? .75 : .1, r.hp); return this; }

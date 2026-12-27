@@ -67,7 +67,7 @@ void main(){ vec2 p=vec2(uv.x*uW,uv.y*720.); vec4 c=vec4(0.);
 const SV = `#version 300 es
 in vec2 p; in vec2 t; in vec4 c; in vec2 e; uniform vec2 uR; uniform vec3 uCam; out vec2 v; out vec4 vc; out vec2 ve; void main(){ v=t; vc=c; ve=e; vec2 q=(p+uCam.xy)/uR*2.-1.; gl_Position=vec4(q.x,-q.y,0.,1.); }`;
 const SF = `#version 300 es
-precision mediump float; in vec2 v; in vec4 vc; in vec2 ve; uniform sampler2D uTex,uTx2; out vec4 o; void main(){ float two=step(1.5,ve.y); vec4 t=mix(texture(uTex,v),texture(uTx2,v),two); vec4 c=vec4(t.rgb*vc.rgb,t.a)*vc.a; c.rgb=mix(c.rgb,vec3(c.a),ve.y-two*2.); o=vec4(c.rgb,c.a*(1.-ve.x)); }`;
+precision mediump float; in vec2 v; in vec4 vc; in vec2 ve; uniform sampler2D uTex,uTx2; out vec4 o; void main(){ float two=step(1.5,ve.y); vec4 t=mix(texture(uTex,v),texture(uTx2,v),two); vec4 c=vec4(t.rgb*vc.rgb,t.a)*vc.a; c.rgb=mix(c.rgb,min(vc.rgb,vec3(1.))*c.a,ve.y-two*2.); o=vec4(c.rgb,c.a*(1.-ve.x)); }`;
 const R = G.R = { W:1280, H:720, tex:{}, ok:false };
 let gl, pb, pw, ps, pd, maskT, quad, vb, vao, buf = new Float32Array(9000 * 40), n = 0, idx;
 const MAXQ = 9000;

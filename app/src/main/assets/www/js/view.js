@@ -33,7 +33,7 @@ V.events = (b, ui) => {
     case 'slam': if (e.type === 'lane') { for (let x = 0; x < R.W; x += 70) { part('smoke', x, e.y, rnd(-30, 30), rnd(-260, -120), .7, 60, [.25, .18, .16], { add:0, gr:110, a:.8 }); part('glow', x, e.y, 0, 0, .25, 170, G.CITIES[b.ci].glow); } } else boom({ x:e.x, y:e.y, r:e.r * 1.3, src:'slam' }); shake = 15; A.sfx('slam'); break;
     case 'tele': A.sfx('tele'); break;
     case 'phase': if (e.p > 0) { bfrom = e.p - 1; bto = e.p; bmix = .001; flash = 1; shake = 22; slowmo = .7; vb = 1; } A.sfx('roar'); ui.toast(''); ui.phase(e.p); b.boss.x = V.bossX(b.ci, e.p); break;
-    case 'weak': A.sfx('weak'); ui.tip('weak', '붉은 약점이 드러나면 눌러서 집중 사격'); break;
+    case 'weak': A.sfx('weak'); break;
     case 'weakhit': rings.push({ x:e.x, y:e.y, t:.4, r:150, c:[1, .8, .3] }); shake = 8; A.sfx('crit'); break;
     case 'focus': rings.push({ x:e.x, y:e.y, t:.35, r:70, c:[1, .9, .6] }); A.sfx('tap'); break;
     case 'charge': A.sfx('roar'); ui.toast('큰 공격이 온다! 피해를 집중해 끊어라', 1); break;
@@ -46,11 +46,10 @@ V.events = (b, ui) => {
     case 'skill': if (e.id === 'repair') { for (let i = 0; i < 22; i++) part('dot', b.van.x + rnd(-180, 180) * k, b.van.y - rnd(0, 170) * k, 0, rnd(-90, -30), 1, 7, [.6, 1, .6]); A.sfx('heal'); } else if (e.id === 'nitro') { A.sfx('nitro'); ui.vib(40); } else A.sfx('whistle'); break;
     case 'tier': { const m = b.muzzle({ slot:e.slot }); rings.push({ x:m.x, y:m.y, t:.5, r:130 * k, c:[1, .8, .35] }); for (let i = 0; i < 14; i++) part('dot', m.x, m.y, rnd(-150, 150), rnd(-220, 20), .7, 6, [1, .8, .35], { g:400 }); A.sfx('up'); wk[e.slot] = 1; break; }
     case 'offer': ui.offer(b); break;
-    case 'go': rings.push({ x:e.x, y:e.y, t:.4, r:34, c:[1, .8, .45] }); A.sfx('tap'); break;
-    case 'nest': A.sfx('roar'); ui.tip('nest', '둥지가 깨어났다. 붉은 원을 피하며 둥지를 부순다'); break;
+    case 'nest': A.sfx('roar'); ui.tip('nest', '둥지가 길을 막았다. 붉은 원을 위아래로 피하며 부순다'); break;
     case 'poi': { const q = e.p; if (q.k === 'nest') { boom({ x:q.x, y:q.y - 30, r:150, src:'boom' }); for (let i = 0; i < 26; i++) part('smoke', q.x + rnd(-70, 70), q.y - rnd(0, 90), rnd(-60, 60), rnd(-260, -60), rnd(.8, 1.7), 60, [1, rnd(.3, .6), .12], { gr:80, a:.8 }); flash = .5; shake = 16; slowmo = .5; } A.sfx('up'); ui.poi(b, q); break; }
     case 'camp': case 'scav': case 'gate': ui.spot(b, e); break;
-    case 'unseal': (b.ann = b.ann || []).unshift([ui.josa(b.city.land, '이', '가') + ' 열렸다', '화살표를 따라가자']); if (!b.offer) setTimeout(() => ui.ann(b), 900); break;
+    case 'unseal': (b.ann = b.ann || []).unshift([ui.josa(b.city.land, '이', '가') + ' 보인다', '길의 끝에서 기다린다']); if (!b.world && !b.offer) setTimeout(() => ui.ann(b), 900); break;
     case 'hope': flash = 1; ui.toast('"아빠, 일어나!"'); A.sfx('heal'); break;
     case 'win': slowmo = 1.1; shake = b.boss ? 30 : 6; flash = b.boss ? 1.4 : .3; A.sfx(b.boss ? 'roar' : 'up'); ui.end(b, 'win'); break;
     case 'lose': slowmo = 1.2; shake = 24; A.sfx('slam'); ui.end(b, 'lose'); break;
@@ -72,7 +71,7 @@ V.draw = (b, dt) => {
   else R.bg(o);
   R.begin(); if (WD) under(b);
   /* 바닥 표식 */
-  for (const z of b.zone) { const k = 1 - z.t / z.max, a = .25 + .5 * k + .12 * Math.sin(T * 22), c = [1, .18, .08]; if (z.type === 'lane') { R.spr('beam', R.W / 2, z.y, R.W * 1.15, 96, 0, c, a * .9, .8); R.spr('px', R.W / 2, z.y, R.W * k, 50, 0, c, .16 + .1 * k, .7); } else { const rx = z.r * .8 + v.hw * .6, ry = z.r * .5 + 8; R.spr('shadow', z.x, z.y, rx * 2.4, ry * 2.4, 0, W3, .7); R.spr('glow', z.x, z.y, rx * 2.8, ry * 2.8, 0, c, a, .5); } }
+  for (const z of b.zone) { const k = 1 - z.t / z.max, a = .25 + .5 * k + .12 * Math.sin(T * 22), c = [1, .18, .08]; if (z.type === 'lane') { R.spr('beam', R.W / 2, z.y, R.W * 1.15, 96, 0, c, a * .9, .8); R.spr('px', R.W / 2, z.y, R.W * k, 50, 0, c, .16 + .1 * k, .7); for (const s of [-1, 1]) R.spr('px', R.W / 2, z.y + s * 27, R.W, 2.5, 0, [1, .92, .8], .55 + .3 * k); } else { const rx = z.r * .8 + v.hw * .6, ry = z.r * .5 + 8; R.spr('shadow', z.x, z.y, rx * 2.4, ry * 2.4, 0, W3, .7); R.spr('glow', z.x, z.y, rx * 2.8, ry * 2.8, 0, c, a, .5); R.spr('ring', z.x, z.y, rx * 2.25, ry * 2.25, 0, [1, .93, .85], .5 + .35 * k); } }
   /* 깊이 순 */
   const L = (WD ? b.en.filter(e => b.seen(e, 60)) : b.en).map(e => ({ y:e.y, e })); if (WD) objects(b, L, dt); L.push({ y:v.y + 2, v:1 }); b.obs.forEach(q => L.push({ y:q.y, q })); corpses.forEach(c => L.push({ y:c.y - 1, c })); L.sort((a, b) => a.y - b.y);
   for (const i of L) {
@@ -117,24 +116,29 @@ function van(b, v, dt) {
 const inv = (b, x, y, m) => x > b.cam.x - m && x < b.cam.x + b.W + m && y > b.cam.y - m && y < b.cam.y + 720 + m;
 /* 바닥에 깔리는 것 : 차선, 거점 둘레, 경로 */
 function under(b) {
-  const c = b.cam, v = b.van, m = b.map; for (const r of m.roads) { if (r.v) { const x = r.x + 100; if (x < c.x - 20 || x > c.x + b.W + 20) continue; for (let y = Math.max(r.y0 + 40, Math.floor((c.y - 40) / 95) * 95); y < Math.min(r.y1, c.y + 760); y += 95) if (m.ys.every(q => y < q - 30 || y > q + 210)) R.spr('px', x, y, 5, 42, 0, [.62, .55, .40], .30); } else { const y = r.y + 100; if (y < c.y - 20 || y > c.y + 740) continue; for (let x = Math.max(r.x0 + 40, Math.floor((c.x - 40) / 95) * 95); x < Math.min(r.x1, c.x + b.W + 40); x += 95) if (m.xs.every(q => x < q - 30 || x > q + 210)) R.spr('px', x, y, 46, 4.5, 0, [.62, .55, .40], .30); } }
+  const c = b.cam, v = b.van, m = b.map;
+  /* 큰길 가운데 줄과 골목의 줄 */
+  for (let x = Math.floor((c.x - 60) / 95) * 95; x < c.x + b.W + 60; x += 95) if (m.xs.every(q => Math.abs(q - x) > 90)) R.spr('px', x, m.py(x), 46, 4.5, Math.atan(m.sl(x)), [.62, .55, .40], .34);
+  for (const x of m.xs) if (x > c.x - 20 && x < c.x + b.W + 20) for (let y = Math.floor((c.y - 40) / 95) * 95; y < c.y + 760; y += 95) if (Math.abs(y - m.py(x)) > 200) R.spr('px', x, y, 5, 42, 0, [.62, .55, .40], .28);
+  /* 위아래로 끌 때 : 갈 자리를 보여 준다 */
+  if (Math.abs(b.offT - b.off) > 6) { const y = m.py(v.x) + b.offT; R.spr('ring', v.x, y + 2, 176, 58, 0, [1, .82, .45], .75, .6); }
   for (const p of b.poi) { if (!inv(b, p.x, p.y, 420)) continue; const q = .5 + .5 * Math.sin(T * 2.4); if (p.k === 'nest' && !p.done) { R.spr('glow', p.x, p.y, 760, 420, 0, [.9, .08, .05], .42 + .12 * q, 1); R.spr('ring', p.x, p.y, 1040, 560, 0, [1, .2, .1], .13, 1); } else if (p.k === 'camp') { R.spr('glow', p.x, p.y, 620, 400, 0, [1, .62, .25], .42 + .06 * Math.sin(T * 9), 1); R.spr('ring', p.x, p.y, 350, 230, 0, [1, .8, .4], .25, 1); } else if (p.k === 'scav' && !p.done) R.spr('ring', p.x, p.y, 240, 140, 0, [1, .85, .4], .3 + .2 * q, 1); else if (p.k === 'boss') { const on = b.open; R.spr('glow', p.x, p.y, 900, 540, 0, on ? C3(b.city.glow) : [.6, .05, .05], .35 + .2 * q, 1); R.spr('ring', p.x, p.y, 440, 260, 0, on ? [1, .8, .35] : [.8, .15, .1], .35 + .2 * q, 1); } else if (p.k === 'elite' && !p.done) R.spr('glow', p.x, p.y, 520, 300, 0, [.55, .12, .5], .4, 1); }
-  const r = b.route; if (r) { let x = v.x, y = v.y, left = 20, tot = 0; for (let i = r.i; i < r.p.length && tot < 2400; i++) { const [px, py] = r.p[i], l = Math.hypot(px - x, py - y); let d = left; while (d < l) { const X = x + (px - x) * d / l, Y = y + (py - y) * d / l; if (tot + d > 80 && inv(b, X, Y, 20)) R.spr('dot', X, Y, 9, 7, 0, [1, .78, .36], .75); d += 34; } left = d - l; tot += l; x = px; y = py; } R.spr('ring', r.x, r.y, 64 + 8 * Math.sin(T * 5), 40, 0, [1, .8, .4], .9, 1); }
+
 }
 const C3 = c => c, cnt = () => { let n = 0; while (R.A['@b' + n]) n++; return n || 1; };
 function objects(b, L) {
-  const m = b.map; for (const o of m.build) if (inv(b, o.x, o.y - 150, 330)) L.push({ y:o.y, o }); for (const o of m.prop) if (inv(b, o.x, o.y - 40, 160)) L.push({ y:o.y, o }); for (const o of b.crates) if (!o.got && inv(b, o.x, o.y, 60)) L.push({ y:o.y, o:{ k:'crate', x:o.x, y:o.y } });
+  const m = b.map; for (const o of m.build) if (inv(b, o.x, o.y - 150, 330)) L.push({ y:o.y, o }); for (const o of m.prop) if (inv(b, o.x, o.y - 40, 160)) L.push({ y:o.y, o }); for (const o of b.items) if (!o.got && inv(b, o.x, o.y, 90)) L.push({ y:o.y, o });
   for (const p of b.poi) if (inv(b, p.x, p.y, 200) && !(p.k === 'nest' && p.e) && p.k !== 'elite') L.push({ y:p.y + (p.k === 'camp' ? 10 : 0), o:{ k:'poi', p, x:p.x, y:p.y } });
 }
 function wobj(b, o, dt) {
   const v = b.van, t = b.city.tint, lit = .60 + .30 * b.city.night + .42 * Math.exp(-((o.x - v.x) ** 2 + (o.y - v.y) ** 2) / 120000), col = [t[0] * lit, t[1] * lit, t[2] * lit];
   if (o.k === 'tree') { const h = 175 * o.s, s = R.A['@tree']; if (!s) return; const w = h * s.w / s.h, hide = v.y < o.y - 8 && v.y > o.y - h && Math.abs(v.x - o.x) < w * .4 + 30; o.a = (o.a === undefined ? 1 : o.a) + ((hide ? .4 : 1) - (o.a === undefined ? 1 : o.a)) * Math.min(1, dt * 8); R.spr('shadow', o.x, o.y, w * .8, 26, 0, W3, .7); R.spr('@tree', o.x, o.y + 6, w, h, Math.sin(T * .9 + o.x) * .012, col, o.a, 0, 0, o.x % 2 > 1, .5, 1); }
-  else if (o.k === 'wreck') { const n = 'wreck' + o.v; R.spr('shadow', o.x, o.y + 6, 130, 34, 0, W3, .85); R.spr(n, o.x, o.y - 18, 104, 104 * asp(n), 0, col, 1); }
-  else if (o.k === 'crate') { R.spr('shadow', o.x, o.y + 4, 56, 18, 0, W3, .8); R.spr('glow', o.x, o.y - 14, 120, 110, 0, [1, .7, .25], .42 + .16 * Math.sin(T * 5 + o.x), 1); R.spr('crate', o.x, o.y - 14, 40, 40 * asp('crate'), 0, W3, 1); }
+  else if (o.k === 'wreck') { const n = 'wreck' + o.v; R.spr('shadow', o.x, o.y + 6, 130, 34, 0, W3, .85); const q = .5 + .5 * Math.sin(T * 5 + o.x), h = 104 * asp(n); R.spr('glow', o.x, o.y - 10, 210, 120, 0, [1, .42, .08], .34 + .3 * q, 1); R.spr(n, o.x, o.y - 18, 113, 113 * asp(n), 0, [1, .45, .1], .95, 0, 1); R.spr(n, o.x, o.y - 18, 104, h, 0, [1.35, 1.25, 1.15], 1); }
+  else if (o.k === 'crate') { R.spr('shadow', o.x, o.y + 4, 56, 18, 0, W3, .8); R.spr('glow', o.x, o.y - 14, 120, 110, 0, [1, .7, .25], .42 + .16 * Math.sin(T * 5 + o.x), 1); const y = o.y - 20 - 5 * Math.sin(T * 4 + o.x), a = asp('crate'); R.spr('ring', o.x, o.y + 2, 84, 38, 0, [1, .85, .35], .9, 1); R.spr('crate', o.x, y, 58, 58 * a, 0, [1, .82, .3], 1, 0, 1); R.spr('crate', o.x, y, 50, 50 * a, 0, [1.7, 1.5, 1.15], 1); }
   else if (o.k === 'poi') { const p = o.p, q = .5 + .5 * Math.sin(T * 3);
     if (p.k === 'camp') { R.spr('@camp', o.x, o.y + 34, 170, 170 * asp('@camp'), 0, W3, 1, 0, 0, false, .5, 1); R.spr('glow', o.x + 6, o.y + 6, 150 + 14 * Math.sin(T * 13), 130, 0, [1, .55, .2], .5, 1); if (Math.random() < .2) part('dot', o.x + rnd(-8, 8), o.y, rnd(-14, 14), rnd(-110, -60), 1.1, 5, [1, .7, .3], {}); }
     else if (p.k === 'nest') { if (p.done) { R.spr('@nest', o.x, o.y + 26, 170, 170 * asp('@nest') * .72, 0, [.16, .13, .12], .95, 0, 0, false, .5, 1); if (Math.random() < .12) part('smoke', o.x + rnd(-40, 40), o.y - 30, rnd(-10, 20), rnd(-70, -40), 1.8, 40, [.16, .14, .13], { add:0, gr:40, a:.4 }); } else R.spr('@nest', o.x, o.y + 30, 200, 200 * asp('@nest'), 0, W3, 1, 0, 0, false, .5, 1); }
-    else if (p.k === 'scav') { const c = p.done ? [.4, .4, .42] : col; R.spr('shadow', o.x, o.y + 10, 190, 44, 0, W3, .8); R.spr('wreck1', o.x - 26, o.y - 20, 128, 128 * asp('wreck1'), 0, c, 1); R.spr('crate', o.x + 48, o.y - 8, 50, 50 * asp('crate'), 0, p.done ? c : W3, 1); if (!p.done) R.spr('glow', o.x + 40, o.y - 20, 200, 170, 0, [1, .8, .35], .3 + .25 * q, 1); }
+    else if (p.k === 'scav') { const c = p.done ? [.4, .4, .42] : col; R.spr('shadow', o.x, o.y + 10, 190, 44, 0, W3, .8); const hn = '@b' + (b.ci + p.id) % cnt(); R.spr(hn, o.x - 14, o.y - 10, 230, 230 * asp(hn), 0, p.done ? c : [1.35, 1.2, .95], 1, 0, 0, 0, .5, .92); R.spr('crate', o.x + 88, o.y - 2, 46, 46 * asp('crate'), 0, p.done ? c : [1.5, 1.35, 1.1], 1); if (!p.done) R.spr('glow', o.x, o.y - 40, 300, 240, 0, [1, .8, .35], .3 + .25 * q, 1); }
     else if (p.k === 'boss' && !b.open) { for (const x of [-150, 150]) R.spr('@root', o.x + x, o.y + 46, 150, 150 * asp('@root'), 0, [.8, .55, .55], 1, 0, 0, x > 0, .5, 1); } }
   else { const lm = o.k === 'lm', n = lm ? '@lm' : '@b' + (+o.k[1] % cnt()), s = R.A[n]; if (!s) return; const w = lm ? Math.min(400, 520 * s.w / s.h) : o.w, h = w * s.h / s.w, hide = v.y < o.y - 14 && v.y > o.y - h * .92 && Math.abs(v.x - o.x) < w * .5 + 30, a0 = o.a === undefined ? 1 : o.a; o.a = a0 + ((hide ? .32 : 1) - a0) * Math.min(1, dt * 7); R.spr('shadow', o.x, o.y - 24, w * 1.12, 130, 0, W3, .9 * o.a); if (lm && b.open) R.spr('glow', o.x, o.y - h * .5, w * 1.8, h * 1.5, 0, b.city.glow, .3 + .1 * Math.sin(T * 2), 1); R.spr(n, o.x, o.y + 16, w, h, 0, lm ? [col[0] * 1.2, col[1] * 1.2, col[2] * 1.2] : col, o.a, 0, 0, o.f && !lm, .5, 1); }
 }
